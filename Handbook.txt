@@ -1,0 +1,26 @@
+Activate .venv- virtual environment (option)
+.venv\Scripts\activate
+pip install -r requirement.txt
+
+
+create requiement.txt
+embedding model- from Hugging face
+
+Need to install terrasect & poppler
+
+########## To run access fast API end point
+pip install fastapi uvicorn python-dotenv
+uvicorn main:app --reload --port 5000
+
+## how to run react
+
+cd myapp
+npm install
+npm run dev
+
+what is hot fix deployment process
+what is the securiy features in Bharat Pashudhan
+what is preuat branch for
+what is presit branch for
+what is bharat pashudhan archival strategy
+what are the api available for milk schedule
